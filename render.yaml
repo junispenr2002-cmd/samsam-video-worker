@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: samsam-video-worker
+    runtime: docker
+    plan: starter        # Chromium at 1080x1920 needs more than the 512 MB of the free plan
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
