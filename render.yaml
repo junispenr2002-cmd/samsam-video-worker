@@ -1,0 +1,163 @@
+# 20 workers from this one repository. Each gets its own generated WORKER_KEY (Render dashboard > the service > Environment).
+# plan: free is the cheapest; change it to starter (or bigger) here if the free plan runs out of memory. Add or remove blocks to change the number.
+services:
+  - type: web
+    name: samsam-video-worker
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-02
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-03
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-04
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-05
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-06
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-07
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-08
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-09
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-10
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-11
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-12
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-13
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-14
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-15
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-16
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-17
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-18
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-19
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
+  - type: web
+    name: samsam-video-worker-20
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: WORKER_KEY
+        generateValue: true
